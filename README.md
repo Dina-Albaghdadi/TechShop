@@ -7,7 +7,7 @@ A comprehensive **Full-Stack E-Commerce** website built with **PHP** and **MySQL
 ## 👤 Admin Demo Credentials
 To explore the administrative features, use the following test account:
 *   **Email:** `dina@techshop.com`
-*   **Password:** `Dina`
+*   **Password:** `Dina1234`
 ![Login page](Project-preview/Login-page.png)
 ---
 
